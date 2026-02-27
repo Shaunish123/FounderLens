@@ -14,6 +14,7 @@
 
 - [Overview](#-overview)
 - [Live Demo](#-live-demo)
+- [What Sets This Apart](#what-sets-this-apart-strategic-analysis)
 - [Smart Features](#-smart-features)
 - [Architecture](#-architecture)
 - [Workflow](#-workflow)
@@ -42,9 +43,29 @@ Built as a take-home challenge to demonstrate: full-stack Next.js 16 (App Router
 
 ## 🚀 Live Demo
 
+https://founder-lens-nu.vercel.app/
+
 > **Deployed on Vercel.** See [Deployment (Vercel)](#-deployment-vercel) section for setup details.
 
 ---
+
+## What Sets This Apart (Strategic Analysis)
+
+Why FounderLens? 
+
+Most sourcing tools are boring CRUD apps. FounderLens is a decision-support engine built specifically for the VC workflow.
+
+1. Thesis-First Discovery
+
+While other tools default to broad filters, FounderLens is driven by a custom Thesis Engine. What is a "strong lead" is subjective to the fund; our system uses your specific investment criteria to filter the noise.
+
+2. Explainable AI (The "Why" vs. "What")
+
+VCs don't trust "black box" scores. FounderLens features an Explanation Engine that breaks down every match score into auditable reasons (e.g., "+15 Industry Overlap", "-5 Stage Mismatch"), making every recommendation transparent.
+
+3. High-Signal Velocity
+
+We don't just summarize text; we perform Signal Extraction. Our pipeline identifies "Green Flags" like recent hiring trends, product launches, or blog updates, rendering them in a visual timeline so you can feel the company's momentum.
 
 ## ✨ Smart Features
 
@@ -371,8 +392,6 @@ JINA_API_KEY=your_jina_key_here
 | Neither key set | Returns structured mock/fallback data |
 | No `JINA_API_KEY` | Jina Reader still works (public, rate-limited) |
 
-> ⚠️ **Never commit `.env.local` to Git.** It is listed in `.gitignore`.
-
 ---
 
 ## 💻 Local Setup
@@ -533,6 +552,8 @@ Enriches a company profile using Jina Reader + LLM. **Server-side only.**
 - ✅ User notes and lists are stored in `localStorage` — never sent to any server
 
 ---
+
+
 
 ## 📝 License
 
