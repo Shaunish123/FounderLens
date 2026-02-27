@@ -1,0 +1,77 @@
+[
+  {
+    "id": "c1a2b3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "CloudScale AI",
+    "website": "https://cloudscale.ai",
+    "location": "Bengaluru, India",
+    "sector": "AI/ML",
+    "stage": "Seed",
+    "founded": "2024",
+    "description": "AI-powered cloud infrastructure optimization platform for enterprises.",
+    "enrichedData": {
+      "status": "pending"
+    },
+    "notes": "",
+    "listIds": []
+  },
+  {
+    "id": "d2b3c4e5-f6a7-8901-bcde-f12345678901",
+    "name": "PayBridge",
+    "website": "https://paybridge.io",
+    "location": "Mumbai, India",
+    "sector": "FinTech",
+    "stage": "Pre-Seed",
+    "founded": "2025",
+    "description": "Unified payment infrastructure for cross-border B2B transactions.",
+    "enrichedData": {
+      "status": "pending"
+    },
+    "notes": "",
+    "listIds": []
+  },
+  {
+    "id": "e3c4d5f6-a7b8-9012-cdef-123456789012",
+    "name": "DevForge",
+    "website": "https://devforge.dev",
+    "location": "San Francisco, USA",
+    "sector": "Developer Tools",
+    "stage": "Series A",
+    "founded": "2023",
+    "description": "Open-source platform for automated code review and CI/CD pipeline management.",
+    "enrichedData": {
+      "status": "pending"
+    },
+    "notes": "",
+    "listIds": []
+  },
+  {
+    "id": "f4d5e6a7-b8c9-0123-defa-234567890123",
+    "name": "MediSync",
+    "website": "https://medisync.health",
+    "location": "Berlin, Germany",
+    "sector": "HealthTech",
+    "stage": "Seed",
+    "founded": "2024",
+    "description": "AI-driven clinical data integration platform for hospitals and clinics.",
+    "enrichedData": {
+      "status": "pending"
+    },
+    "notes": "",
+    "listIds": []
+  },
+  {
+    "id": "a5e6f7b8-c9d0-1234-efab-345678901234",
+    "name": "StackLayer",
+    "website": "https://stacklayer.com",
+    "location": "London, UK",
+    "sector": "SaaS",
+    "stage": "Pre-Seed",
+    "founded": "2025",
+    "description": "No-code API management and monitoring platform for small engineering teams.",
+    "enrichedData": {
+      "status": "pending"
+    },
+    "notes": "",
+    "listIds": []
+  }
+]
